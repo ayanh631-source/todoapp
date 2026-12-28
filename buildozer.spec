@@ -1,4 +1,8 @@
 [app]
+android.api = 33
+android.minapi = 21
+android.ndk = 25b
+android.archs = arm64-v8a
 title = TodoApp
 package.name = todoapp
 package.domain = org.ayan
